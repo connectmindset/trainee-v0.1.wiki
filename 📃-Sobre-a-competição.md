@@ -26,11 +26,14 @@
         Assim que a avaliação for concluída, você receberá um contato nosso via e-mail com seu resultado, caso tenha sido selecionado para segunda etapa, conterá as instruções para a próxima etapa.
 
 # Segunda etapa: Projeto
+Aqui contera somente o resumo do ocorrera na proxima etapa, no mais somente para os que forem selecionados.
    * ## Abertura
         Com a primeira etapa concluída, os dez selecionados irão ser informados da data de abertura e o acesso a segunda etapa que será privada, mas somente liberado na abertura, contendo o segundo desafio que será um projeto realista, materiais para estudo e mentoria onde irão variar dependendo entre front e back-end.
    * ## Recursos
       * ### Material para estudo
+         Sera disponibilizado materiais e tutoriais referente aos conhecimentos requisitados para as vagas ao candidatos, para que possam usar como apoio e estudo durante o desafio.
       * ### Mentoria
+         Sera realizado momentos mentorias, podendo ser remotas, presenciais, dedicadas, compartilhada, momentaneas, longas ou apenas um post para sanar duvidas, explicar alguma coisa e etc, durante o desafio.
       * ### Canais de comunicação
    * ## Desafio
       * ### Individual: Tasks componentes
@@ -42,7 +45,13 @@
         
         Essa etapa encerra com a realização da primeira entrega, que são os componentes individuais do projeto, possivelmente com uma reunião presencial ou remota para debater sobre a entrega.
       * ### Dupla: Integração dos componentes.
+        Nessa etapa os candidatos formaram duplas aleatoriamente de um front-end e um back-end, para que agora trabalhem em equipe, integrando seus componentes individuais fazendo com o projeto comece a tomar corpo e as features fiquem completas.
+
+        Nessa etapa a avaliação sera em cima do trabalho em equipe da dupla e seu resultado como tal, podendo ocorrer um momento onde ocorra da dupla trabalhe presencialmente em nosso escritorio.
+
+        Essta etapa encerra com a entrega do projeto funcionando após ocorre a integração dos componentes e as features estarem completas.
    * ## Entrevista tecnica
+        Por fim os candidatos seram convidados individualmente a virem ao escritorio para a entrevista tecnica individuais, somente para conversa, perguntas, discutir sobre o projeto, expecirencia e etc, os desafios encerraram.
    * ## Avaliação
         Com a entrega individual dos componentes, integração dos componentes e entrega final do projeto e a entrevista tecnica, iremos te avaliar tanto seu desempenho individual, trabalhando em equipe e você como pessoa.
 # Resultado
