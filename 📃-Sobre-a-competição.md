@@ -1,4 +1,5 @@
 # Primeira etapa: Inscrição
+   Dos inscritos, somente dez passaram para a próxima etapa.
    * ## Primeiro desafio
         Os desafios já começam na inscrição, alem dos seus dados pessoais e curriculum é necessario que resolva o algoritmo proposto, para que possamos avaliar inicialmente sua logica e a forma de resolução para efetivar sua inscrição.
 
@@ -18,6 +19,10 @@
 
         Não menospreze essa etapa, para nós tem a mesma importancia que a parte tecnica e muitas vezes dependendo da situação vai ter muito mais peso e podera te **aprovar** ou **reprovar**, não buscamos um robo, então **capriche**.
    * ## Avaliação
+        Agora com todas os parâmetros necessários para avaliação, iremos te avaliar pelo seu curriculum, resolução do primeiro desafio e seu teste psicológico. 
+
+        Assim que a avaliação for concluída, você receberá um contato nosso via e-mail com seu resultado, caso tenha sido selecionado para segunda etapa, conterá as instruções para a próxima etapa.
+
 # Segunda etapa: Projeto
    * ## Abertura
    * ## Recursos
