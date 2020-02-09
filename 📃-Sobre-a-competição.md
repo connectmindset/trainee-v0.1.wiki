@@ -1,5 +1,7 @@
 # Primeira etapa: Inscrição
    Dos inscritos, somente dez passaram para a próxima etapa.
+
+   Antes de qualquer coisa, [descubra sobre vagas](https://github.com/connectmindset/trainee-v0.1/wiki/%F0%9F%93%91-Descri%C3%A7%C3%A3o-das-vagas) em jogo.
    * ## Primeiro desafio
         Os desafios já começam na inscrição, alem dos seus dados pessoais e curriculum é necessario que resolva o algoritmo proposto, para que possamos avaliar inicialmente sua logica e a forma de resolução para efetivar sua inscrição.
 
