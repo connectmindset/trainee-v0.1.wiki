@@ -35,6 +35,7 @@ Aqui contera somente o resumo do ocorrera na proxima etapa, no mais somente para
       * ### Mentoria
          Sera realizado momentos mentorias, podendo ser remotas, presenciais, dedicadas, compartilhada, momentaneas, longas ou apenas um post para sanar duvidas, explicar alguma coisa e etc, durante o desafio.
       * ### Canais de comunicação
+         Sera aberto um canal de comunicação como slack, discord ou outro para comunicação e troca de experiencia, fora email e etc.
    * ## Desafio
       * ### Individual: Tasks componentes
         Nessa etapa os candidatos iram desenvolver os features/componentes do projeto referente a vaga que estão concorrendo, sendo front-end a interface web e back-end a api do projeto.
