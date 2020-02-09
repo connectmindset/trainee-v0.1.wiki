@@ -1,5 +1,5 @@
 # Primeira etapa: Inscrição
-   Dos inscritos, somente dez passaram para a próxima etapa.
+   Dos inscritos, somente dez passaram para a próxima etapa, sendo cinco para cada vaga.
 
    Antes de qualquer coisa, [descubra sobre vagas](https://github.com/connectmindset/trainee-v0.1/wiki/%F0%9F%93%91-Descri%C3%A7%C3%A3o-das-vagas) em jogo.
    * ## Primeiro desafio
@@ -27,13 +27,23 @@
 
 # Segunda etapa: Projeto
    * ## Abertura
+        Com a primeira etapa concluída, os dez selecionados irão ser informados da data de abertura e o acesso a segunda etapa que será privada, mas somente liberado na abertura, contendo o segundo desafio que será um projeto realista, materiais para estudo e mentoria onde irão variar dependendo entre front e back-end.
    * ## Recursos
       * ### Material para estudo
       * ### Mentoria
       * ### Canais de comunicação
    * ## Desafio
       * ### Individual: Tasks componentes
+        Nessa etapa os candidatos iram desenvolver os features/componentes do projeto referente a vaga que estão concorrendo, sendo front-end a interface web e back-end a api do projeto.
+
+        Nesse momento suas entregas são individuais, as features não estaram completas, pois ainda não estão integradas com a outra parte que no caso ocorre quando a interface se integrar com a api. 
+
+        Isso tudo é para que nesse momento o candidatos sejam avaliados e mentoriados individualmente.
+        
+        Essa etapa encerra com a realização da primeira entrega, que são os componentes individuais do projeto, possivelmente com uma reunião presencial ou remota para debater sobre a entrega.
       * ### Dupla: Integração dos componentes.
    * ## Entrevista tecnica
    * ## Avaliação
+        Com a entrega individual dos componentes, integração dos componentes e entrega final do projeto e a entrevista tecnica, iremos te avaliar tanto seu desempenho individual, trabalhando em equipe e você como pessoa.
 # Resultado
+Com a avaliação finalizada, os vencedores seram contatados para preparação e contratação imediata, os demais entraram para nosso banco de dados de talentos priorizados conforme o resultado de suas avaliações, com a previsão de serem contratados futuramente, pois a tendencia é que a demanda somente aumente e venhamos precisar de mais profissionais para nossa equipe.
