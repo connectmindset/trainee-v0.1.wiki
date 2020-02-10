@@ -47,7 +47,7 @@ Siga as instruções abaixo para a vaga desejada front-end ou back-end, a entreg
 
 > _\* Caso os códigos sejam iguais iremos verificar para ver se não houve uma coincidência e a partir disso poderemos pedir para a pessoa explicar o código para verificar se ela tem conhecimento do que escreveu._
 
-***Dica:.*** _Para que não haja problema com alguém copiando o seu código, não compartilhe o link com ninguém além de nós._
+***Dica:.*** _Para que não haja problema com alguém copiando o seu código, ***não compartilhe*** o link com ninguém além de nós._
 
 ## ❔ Dúvidas
 
