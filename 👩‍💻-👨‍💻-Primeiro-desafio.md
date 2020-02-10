@@ -55,6 +55,6 @@ Siga as instruções abaixo para a vaga desejada front-end ou back-end, a entreg
 
 # 🚩 Conclusão
 
-📆 Os desafios só serão ***válidos*** se forem enviados ***até*** o último dia da inscrição no Sympla ***(29/03/2020)***.
+📆 Os desafios só serão ***válidos*** se forem enviados ***até*** o último dia da inscrição no Sympla ***(29/02/2020)***.
 
 🔥🔥 ***Happy Coding, boa sorte e tenha perseverança*** 🔥🔥
