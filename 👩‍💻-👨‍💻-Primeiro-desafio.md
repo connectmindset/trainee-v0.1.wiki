@@ -44,7 +44,4 @@ Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega 
 
 # Conclusão
 
-***Happy Coding, boa sorte e tenha perseverança*** 🔥🔥.
-
-🚧 ***Não tenha medo de tentar, mas tenha vontade de aprender.*** 🚧
-
+🔥🔥 ***Happy Coding, boa sorte e tenha perseverança*** 🔥🔥.
