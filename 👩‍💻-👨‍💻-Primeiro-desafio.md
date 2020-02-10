@@ -38,6 +38,14 @@ Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega 
 * A entrega do código ***deverá*** ser feita pelo ***link*** do código no ***repl.it***
 * Layout que ***deve ser seguido*** ❯ [📦 Layout back-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/back-end.js)
 
+## Regras
+
+- O código ***deve ser único***, caso ocorra ***cópia*** os ***dois candidatos serão desclassificados***.
+- A entrega ***deve*** ser feita no ***tempo determinado*** no final desse documento.
+- O link do repl.it ***deverá*** ser enviado através da ***inscrição no Sympla***.
+
+***Obs:. Para que não haja problema com alguém copiando o seu código, não compartilhe o link com ninguém além de nós.***
+
 ## Dúvidas
 
 [❔ Para qualquer dúvida ou problema pode entrar em contato conosco abrindo uma issue](https://github.com/connectmindset/trainee-v0.1/issues/new).
