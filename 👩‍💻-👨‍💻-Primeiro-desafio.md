@@ -7,7 +7,7 @@ Acontecerá o ***maior*** evento de dev em Cuiabá e com isso ***toda comunidade
 * Se Rogério estiver com ***duas notas de 25 reais*** e receber de uma pessoa ***uma nota de 50 reais***, 
 ele ficará com ***uma nota de 50 reais e uma de 25 reais***, pois terá que ***devolver 25 reais de troco***.
 
-Com isso ***desenvolva um algoritmo*** que retornará ***`TRUE`*** se ***for possível vender*** para ***todos*** que estão na fila de espera ***devolvendo o troco correto*** e ***`FALSE`*** caso ***não*** seja possível.
+Com isso ***desenvolva um algoritmo*** que retornará ***`TRUE`*** se ***for possível vender*** para ***todos*** que estão na ***fila*** de espera ***devolvendo o troco correto*** e ***`FALSE`*** caso ***não*** seja possível.
 
 🥋 ***Exemplos:***
 
