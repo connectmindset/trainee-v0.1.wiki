@@ -13,7 +13,7 @@
         - **Telefone**
         - **Email**
         - **Curriculum em pdf**
-        - **Link do primeiro resolvido no https://repl.it/**
+        - **Link do primeiro desafio resolvido no https://repl.it/**
         - **Github**
         - Linkedin(caso tenha).
    * ## Teste psicológico
