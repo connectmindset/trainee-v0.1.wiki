@@ -28,15 +28,15 @@ Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega 
 
 ## Front-end
 
-* A linguagem para a entrega será Javascript
-* A entrega do código deverá ser feita pelo link do código no repl.it
-* Layout para ser seguido ❯ [📦 Layout front-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/front-end.js) 
+* A linguagem para a entrega será ***JavaScript***
+* A entrega do código ***deverá*** ser feita pelo ***link*** do código no ***repl.it***
+* Layout que ***deve ser seguido*** ❯ [📦 Layout front-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/front-end.js) 
 
 ## Back-end
 
-* A linguagem para a entrega será C#
-* A entrega do código deverá ser feita pelo link do código no repl.it
-* Layout para ser seguido ❯ [📦 Layout back-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/back-end.js)
+* A linguagem para a entrega será ***C#***
+* A entrega do código ***deverá*** ser feita pelo ***link*** do código no ***repl.it***
+* Layout que ***deve ser seguido*** ❯ [📦 Layout back-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/back-end.js)
 
 ## Dúvidas
 
@@ -44,6 +44,6 @@ Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega 
 
 # Conclusão
 
-📆 Os desafios só serão válidos se forem enviados até o último dia da inscrição no Sympla (29/03/2020).
+📆 Os desafios só serão ***válidos*** se forem enviados ***até*** o ***último*** dia da inscrição no Sympla ***(29/03/2020)***.
 
 🔥🔥 ***Happy Coding, boa sorte e tenha perseverança*** 🔥🔥
