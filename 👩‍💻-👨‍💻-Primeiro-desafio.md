@@ -30,10 +30,10 @@ Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega 
 
 * A linguagem para a entrega será Javascript
 * A entrega do código deverá ser feita pelo link do código no repl.it
-* Layout para ser seguido 👉 [💾 Layout front-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/front-end.js)
+* Layout para ser seguido 👉 [📦 Layout front-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/front-end.js)
 
 ## Back-end
 
 * A linguagem para a entrega será C#
 * A entrega do código deverá ser feita pelo link do código no repl.it
-* Layout para ser seguido 👉 [💾 Layout front-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/back-end.js)
+* Layout para ser seguido 👉 [📦 Layout front-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/back-end.js)
