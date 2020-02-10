@@ -40,11 +40,13 @@ Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega 
 
 ## Regras
 
-- O código ***deve ser único***, caso ocorra ***cópia*** os ***dois candidatos serão desclassificados***.
+- O código ***deve ser único***, caso ocorra ***cópia*** os ***dois candidatos serão desclassificados***. *
 - A entrega ***deve*** ser feita no ***tempo determinado*** no final desse documento.
 - O link do repl.it ***deverá*** ser enviado através da ***inscrição no Sympla***.
 
-***Obs:. Para que não haja problema com alguém copiando o seu código, não compartilhe o link com ninguém além de nós.***
+* ***Caso os códigos sejam iguais iremos verificar para ver se não houve uma coincidência, e a partir disso poderemos pedir para a pessoa explicar o código para verificar se ela tem conhecimento do que escreveu.***
+
+***Dica:. Para que não haja problema com alguém copiando o seu código, não compartilhe o link com ninguém além de nós.***
 
 ## Dúvidas
 
