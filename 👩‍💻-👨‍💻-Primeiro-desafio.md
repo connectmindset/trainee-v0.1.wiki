@@ -1,6 +1,6 @@
 # 📝 Descrição do desafio
 
-Acontecerá o ***maior*** evento de dev em Cuiabá e com isso ***toda comunidade dev local*** quer participar desse evento. ***Rogério*** é o ***responsável*** pela vendas dos ingressos desse evento e estará no dia do evento vendendo os ingressos e quer vender para ***todos*** que estiverem na ***fila***. ***Leve em consideração as seguintes condições:***
+Acontecerá o ***maior*** evento de dev em Cuiabá e com isso ***toda comunidade dev local*** quer participar desse evento. ***Rogério*** é o ***responsável*** pela vendas dos ingressos desse evento, ele estará no dia do evento vendendo os ingressos e quer vender para ***todos*** que estiverem na ***fila***. ***Leve em consideração as seguintes condições:***
 
 * ***Cada*** pessoa possui apenas ***uma*** nota de dinheiro podendo ser de ***100, 50 ou 25 reais***.
 * Rogério ***não*** possui ***nenhum dinheiro inicial*** para dar de ***troco***.
