@@ -16,30 +16,30 @@ Mesmo que não atenda a todos conhecimentos necessários no momento, tente, dura
   * Resolver problemas com tecnologia.
   * Ciclo/processo de engenharia/desenvolvimento de software.
   * Controle de versão(git)
-  * Boas praticas e qualidade de codigo:
+  * Boas práticas e qualidade de código:
       * Manutenabilidade
       * Legibilidade
-      * Simples, direto e apenas o necessario.
+      * Simples, direto e apenas o necessário.
 
 #### Para front-end:
   * HTML, CSS, Javacript.
   * Testes.
   * Web/HTTP.
-  * Desejavel:
+  * Desejável:
       * Ecossistema react.
-      * Manipulação de componentes como mapas.
+      * Manipulação de componente do tipo mapa.
       * Manipulação e integração com APIS.
       * Flexbox e grid.
 
 #### Para back-end:
   * Programação orientada a objetos.
   * SOLID.
-  * Testes unitario(TDD séria um diferencial).
+  * Testes unitário(TDD seria um diferencial).
   * Manipulação de banco de dados relacionais(SQL).
   * Noção sobre protocolo HTTP.
   * Noção sobre webApi/API.
-  * Desejavel:
+  * Desejável:
       * Documentação da API.
       * REST API Design: Maturidade level 2.
-      * Ecossitema C# e dotnet core.
+      * Ecossistema C# e dotnet core.
       * Banco de dados postgresql.
