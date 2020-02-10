@@ -1,4 +1,4 @@
-## 📝 Descrição do desafio
+# 📝 Descrição do desafio
 
 Acontecerá o maior evento de dev em Cuiabá e com isso toda comunidade dev local quer participar desse evento. Rogério é o responsável pelo caixa do evento e ele estará no dia vendendo os ingressos, com pretenção de vender para todos que estiverem na fila. ***Leve em consideração as seguintes condições:***
 
