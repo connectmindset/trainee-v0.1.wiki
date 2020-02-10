@@ -40,7 +40,8 @@ Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega 
 
 # Conclusão
 
-***Boa sorte e tenha perseverança*** 🔥🔥.</br>
+***Boa sorte e tenha perseverança*** 🔥🔥.
+</br>
 [❔ Para qualquer dúvida ou problema pode entrar em contato conosco abrindo uma issue](https://github.com/connectmindset/trainee-v0.1/issues/new).
 
 🚧 ***Não tenha medo de tentar, mas tenha vontade de aprender.*** 🚧
