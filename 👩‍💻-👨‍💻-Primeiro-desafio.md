@@ -1,4 +1,4 @@
-# 📝 Descrição do desafio
+## 📝 Descrição do desafio
 
 Acontecerá o maior evento de dev em Cuiabá e com isso toda comunidade dev local quer participar desse evento. Rogério é o responsável pelo caixa do evento e ele estará no dia vendendo os ingressos, com pretenção de vender para todos que estiverem na fila. ***Leve em consideração as seguintes condições:***
 
@@ -22,23 +22,23 @@ de troco 75 reais para a nota de 100 reais. (Ele possuirá duas notas de 50 reai
 não podendo dar o troco para 100 reais).
 ```
 
-# 📌 Instruções para entrega
+## 📌 Instruções para entrega
 
 Siga as instruções abaixo para a vaga desejada front-end ou back-end, a entrega precisa seguir de maneira ***estrita*** as instruções, caso não sejam seguidas terá caráter ***eliminatório***.
 
-## 👓 Front-end
+### 👓 Front-end
 
 * A linguagem para a entrega será ***JavaScript***
 * A entrega do código ***deverá*** ser feita pelo link do código no ***repl.it***
 * Layout que ***deve*** ser seguido ❯ [📦 Layout front-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/front-end.js) 
 
-## 🧠 Back-end
+### 🧠 Back-end
 
 * A linguagem para a entrega será ***C#***
 * A entrega do código ***deverá*** ser feita pelo link do código no ***repl.it***
 * Layout que ***deve*** ser seguido ❯ [📦 Layout back-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/back-end.js)
 
-## 📏 Regras
+### 📏 Regras
 
 - O código deve ser ***único***, caso ocorra ***cópia***, todos candidatos envolvidos serão ***desclassificados***. *
 - A entrega ***deve*** ser feita no ***tempo determinado*** no final desse documento.
@@ -49,11 +49,11 @@ Siga as instruções abaixo para a vaga desejada front-end ou back-end, a entreg
 
 ***Dica:.*** _Para que não haja problema com alguém copiando o seu código, ***não compartilhe*** o link com ninguém além de nós._
 
-## ❔ Dúvidas
+### ❔ Dúvidas
 
 [Para qualquer dúvida ou problema pode entrar em contato conosco abrindo uma issue](https://github.com/connectmindset/trainee-v0.1/issues/new).
 
-# 🚩 Conclusão
+## 🚩 Conclusão
 
 📆 Os desafios só serão ***válidos*** se forem enviados ***até*** o último dia da inscrição no Sympla ***(29/03/2020)***.
 
