@@ -1,6 +1,6 @@
 # 📝 Descrição do desafio
 
-Acontecerá o maior evento de dev em Cuiabá e com isso toda comunidade dev local quer participar desse evento. Rogério é o responsável pela vendas dos ingressos desse evento, ele estará no dia do evento vendendo os ingressos e quer vender para todos que estiverem na fila. ***Leve em consideração as seguintes condições:***
+Acontecerá o maior evento de dev em Cuiabá e com isso toda comunidade dev local quer participar desse evento. Rogério é o responsável pelo caixa do evento e ele estará no dia vendendo os ingressos, com pretenção de vender para todos que estiverem na fila. ***Leve em consideração as seguintes condições:***
 
 * Cada pessoa possui apenas ***uma*** nota de dinheiro podendo ser de ***100, 50 ou 25*** reais.
 * Rogério ***não*** possui nenhum dinheiro inicial para dar de ***troco***.
@@ -24,25 +24,26 @@ não podendo dar o troco para 100 reais).
 
 # 📌 Instruções para entrega
 
-Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega precisa seguir de maneira ***estrita as instruções***, caso não sejam seguidas terá caráter ***eliminatório***.
+Siga as instruções abaixo para a vaga desejada front-end ou back-end, a entrega precisa seguir de maneira ***estrita*** as instruções, caso não sejam seguidas terá caráter ***eliminatório***.
 
 ## 👓 Front-end
 
 * A linguagem para a entrega será ***JavaScript***
 * A entrega do código ***deverá*** ser feita pelo link do código no ***repl.it***
-* Layout que ***deve ser seguido*** ❯ [📦 Layout front-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/front-end.js) 
+* Layout que ***deve*** ser seguido ❯ [📦 Layout front-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/front-end.js) 
 
 ## 🧠 Back-end
 
 * A linguagem para a entrega será ***C#***
 * A entrega do código ***deverá*** ser feita pelo link do código no ***repl.it***
-* Layout que ***deve ser seguido*** ❯ [📦 Layout back-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/back-end.js)
+* Layout que ***deve*** ser seguido ❯ [📦 Layout back-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/back-end.js)
 
 ## 📏 Regras
 
 - O código deve ser ***único***, caso ocorra ***cópia***, todos candidatos envolvidos serão ***desclassificados***. *
 - A entrega ***deve*** ser feita no ***tempo determinado*** no final desse documento.
 - O link do repl.it ***deverá*** ser enviado através da inscrição no ***Sympla***.
+- O código ***deve*** ser feito a partir do layout fornecido.
 
 > _\* Caso os códigos sejam iguais iremos verificar para ver se não houve uma coincidência e a partir disso poderemos pedir para a pessoa explicar o código para verificar se ela tem conhecimento do que escreveu._
 
