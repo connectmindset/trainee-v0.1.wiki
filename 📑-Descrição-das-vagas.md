@@ -5,13 +5,12 @@ Buscamos um profissional que esteja disposto a aprender e se desenvolver junto d
 
 Todos aqui dentro tem uma responsabilidade principal de atuação, como front-end, back-end, mobile, infraestrutura e etc, mas a base é resolver problemas e prosperar nisso, com essa mentalidade, não temos ou criamos barreiras/limites para que isso aconteça, atuando e fazendo o que for preciso para resolvê-lo, pois essa é responsabilidade principal, a falha e o sucesso são responsabilidade de todos.
 
-Além do que é imprescindível o trabalho em equipe, união e humildade, abominamos qualquer coisa que seja contrário a isso, se você se encaixar no contrário, a última bolacha do pacote, tem o espírito do "fodão" e que é melhor que todo mundo, faça um favor para nós, não se inscreva, estamos montando uma equipe, não ilhas.
+Além do que é imprescindível o trabalho em equipe, união e humildade, abominamos qualquer coisa que seja contrário a isso, se você se encaixar no contrário, se sentir a última bolacha do pacote, tem o espírito do "fodão" e que é melhor que todo mundo, faça um favor para nós, não se inscreva, estamos montando uma equipe, não ilhas.
 
-> Não precisamos dizer que na vida não fazemos somente aquilo que queremos e gostamos, que ainda para tal, precisamos construir uma base sólida, que até lá tem muito chão, onde não vivemos sozinhos e precisamos das pessoas ao nosso redor, não é? Nada é fácil, mas é preciso ser feito, não sozinho.
-# 
+> Não precisamos dizer que na vida não fazemos somente aquilo que queremos e gostamos, que ainda para tal, precisamos construir uma base sólida, que até lá tem muito chão, onde não vivemos sozinhos e precisamos das pessoas ao nosso redor, não é? Nada é fácil, mas é preciso ser feito, porém não sozinho.
 
 ### Conhecimento:
-Mesmo que não atenda a todos conhecimentos necessários no momento, tente, durante o projeto proposto como desafio, você terá a oportunidade de aprender e desenvolver suas habilidades, assim mesmo que no final não seja o escolhido, permitiu a oportunidade de aprender para que na próxima tenha um resultado muito melhor.
+Mesmo que não atenda a todos conhecimentos necessários no momento, tente, durante o projeto proposto como desafio, você terá a oportunidade de aprender e desenvolver suas habilidades, assim mesmo que independente do resultado, permitiu a oportunidade de aprender.
 
 #### Base:
   * Resolver problemas com tecnologia.
