@@ -17,7 +17,7 @@
         - **Github**
         - Linkedin(caso tenha).
    * ## Teste psicológico
-        Com sua inscrição efetivada, se tudo ocorrer bem, em breve alguém irá entrar em contato com você para realizar o teste psicológico, muito provavelmente ocorrera remoto, a pessoa irá se identificar.
+        Com sua inscrição efetivada, se tudo ocorrer bem, em breve alguém irá entrar em contato com você para realizar o teste psicológico, muito provavelmente ocorrerá remoto, a pessoa irá se identificar.
 
         Não menospreze essa etapa, para nós tem a mesma importância que a parte técnica e muitas vezes dependendo da situação vai ter muito mais peso e poderá te **aprovar** ou **reprovado**, não buscamos um robô, então **capriche**.
    * ## Avaliação
@@ -26,7 +26,7 @@
         Assim que a avaliação for concluída, você receberá um contato nosso via e-mail com seu resultado, caso tenha sido selecionado para segunda etapa, conterá as instruções para a próxima etapa.
 
 # Segunda etapa: Projeto
-Aqui conterá somente o resumo do ocorrera na próxima etapa, no mais somente para os que forem selecionados.
+Aqui conterá somente o resumo do que ocorrerá na próxima etapa, no mais somente para os que forem selecionados.
    * ## Abertura
         Com a primeira etapa concluída, os dez selecionados irão ser informados da data de abertura e o acesso a segunda etapa que será privada, mas somente liberado na abertura, contendo o segundo desafio que será um projeto realista, materiais para estudo e mentoria onde irão variar dependendo entre front e back-end.
    * ## Recursos
@@ -53,7 +53,7 @@ Aqui conterá somente o resumo do ocorrera na próxima etapa, no mais somente pa
 
         Esta etapa encerra com a entrega do projeto funcionando após ocorre a integração dos componentes e as features estarem completas.
 
-   * ## Entrevista tecnica
+   * ## Entrevista técnica
         Por fim os candidatos serão convidados individualmente a virem ao escritório para a entrevista técnica individuais, somente para conversa, perguntas, discutir sobre o projeto, experiência e etc, os desafios encerraram.
    * ## Avaliação
         Com a entrega individual dos componentes, integração dos componentes e entrega final do projeto e a entrevista técnica, iremos te avaliar tanto seu desempenho individual, trabalhando em equipe e você como pessoa.
