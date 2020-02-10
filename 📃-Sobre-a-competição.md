@@ -3,7 +3,7 @@
 
    Antes de qualquer coisa, [descubra sobre vagas](https://github.com/connectmindset/trainee-v0.1/wiki/%F0%9F%93%91-Descri%C3%A7%C3%A3o-das-vagas) em jogo.
    * ## Primeiro desafio
-        Os desafios já começam na inscrição, alem dos seus dados pessoais e curriculum é necessario que resolva o algoritmo proposto, para que possamos avaliar inicialmente sua logica e a forma de resolução para efetivar sua inscrição.
+        Os desafios já começam na inscrição, além dos seus dados pessoais e curriculum é necessário que resolva o algoritmo proposto, para que possamos avaliar inicialmente sua lógica e a forma de resolução para efetivar sua inscrição.
 
         [Você pode encontrar mais sobre o desafio aqui](https://github.com/connectmindset/trainee-v0.1/wiki/%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB-%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB-Primeiro-desafio)
    * ## Efetivar a inscrição
