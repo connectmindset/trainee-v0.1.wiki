@@ -24,7 +24,7 @@ não podendo dar o troco para 100 reais).
 
 # Instruções para entrega
 
-Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega precisa seguir de maneira estrita as instruções, caso não sejam seguidas terá caráter eliminatório.
+Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega precisa seguir de maneira ***estrita as instruções***, caso não sejam seguidas terá caráter ***eliminatório***.
 
 ## Front-end
 
