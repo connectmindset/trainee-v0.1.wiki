@@ -22,4 +22,10 @@ de troco 75 reais para a nota de 100 reais. (Ele possuirá duas notas de 50 reai
 não podendo dar o troco para 100 reais).
 ```
 
-- 
+# Instruções para entrega
+
+Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega precisa seguir de maneira estrita as instruções, caso não sejam seguidas terá caráter eliminatório.
+
+## Front-end
+
+## Back-end
