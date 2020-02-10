@@ -37,3 +37,10 @@ Siga as instruções abaixo para vaga desejada front-end ou back-end, a entrega 
 * A linguagem para a entrega será C#
 * A entrega do código deverá ser feita pelo link do código no repl.it
 * Layout para ser seguido ❯ [📦 Layout back-end](https://github.com/connectmindset/trainee-v0.1/blob/master/layouts/back-end.js)
+
+# Conclusão
+
+Boa sorte e tenha perseverança 🔥🔥, [❔  para qualquer dúvida pode entrar em contato conosco abrindo uma issue](https://github.com/connectmindset/trainee-v0.1/issues/new)
+
+🚧 ***Não tenha medo de tentar, mas tenha vontade de aprender.*** 🚧
+
