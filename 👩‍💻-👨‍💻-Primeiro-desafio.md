@@ -1,6 +1,6 @@
 # 📝 Descrição do desafio
 
-Acontecerá o maior evento de dev em Cuiabá e com isso toda comunidade dev local quer participar desse evento. Rogério é o responsável pelo caixa do evento e ele estará no dia vendendo os ingressos, com pretenção de vender para todos que estiverem na fila. ***Leve em consideração as seguintes condições:***
+Acontecerá o maior evento de DEV em Cuiabá e com isso, toda comunidade DEV local quer participar desse evento. Rogério é o responsável pelo caixa do evento e ele estará no dia vendendo os ingressos, com pretensão de vender para todos que estiverem na fila. ***Leve em consideração as seguintes condições:***
 
 * Cada pessoa possui apenas ***uma*** nota de dinheiro podendo ser de ***100, 50 ou 25*** reais.
 * Rogério ***não*** possui nenhum dinheiro inicial para dar de ***troco***.
@@ -40,12 +40,12 @@ Siga as instruções abaixo para a vaga desejada front-end ou back-end, a entreg
 
 ## 📏 Regras
 
-- O código deve ser ***único***, caso ocorra ***cópia***, todos candidatos envolvidos serão ***desclassificados***. *
-- A entrega ***deve*** ser feita no ***tempo determinado*** no final desse documento.
+- O código deve ser ***único***, caso ocorra ***cópia***, todos os candidatos envolvidos serão ***desclassificados***. *
+- A entrega ***deve*** ser feita no ***tempo determinado*** no final deste documento.
 - O link do repl.it ***deverá*** ser enviado através da inscrição no ***Sympla***.
 - O código ***deve*** ser feito a partir do layout fornecido.
 
-> _\* Caso os códigos sejam iguais iremos verificar para ver se não houve uma coincidência e a partir disso poderemos pedir para a pessoa explicar o código para verificar se ela tem conhecimento do que escreveu._
+> _\* Caso os códigos sejam iguais iremos verificar para ver se não houve uma coincidência e a partir disso, poderemos pedir para a pessoa explicar o código para verificar se ela tem conhecimento do que escreveu._
 
 ***Dica:.*** _Para que não haja problema com alguém copiando o seu código, ***não compartilhe*** o link com ninguém além de nós._
 
