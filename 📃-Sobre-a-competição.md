@@ -17,9 +17,7 @@
         - **Github**
         - Linkedin(caso tenha).
    * ## Teste psicológico
-       Com o primeiro desafio completo, agora você poderá efetivar sua inscrição, para isso além da sua solução do primeiro desafio, precisará de outras informações, sendo estas:
-
-        Não menospreze essa etapa, para nós tem a mesma importância que a parte técnica e muitas vezes dependendo da situação vai ter muito mais peso e poderá te **aprovar** ou **reprovar**, não buscamos um robô, então **capriche**!
+       Não menospreze essa etapa, para nós tem a mesma importância que a parte técnica e muitas vezes dependendo da situação vai ter muito mais peso e poderá te **aprovar** ou **reprovar**, não buscamos um robô, então **capriche**!
 
    * ## Avaliação
         Agora com todas os parâmetros necessários para avaliação, iremos te avaliar pelo curriculum, resolução do primeiro desafio e seu teste psicológico.
