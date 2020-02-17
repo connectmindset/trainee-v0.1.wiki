@@ -10,7 +10,16 @@ Ademais, é imprescindível o trabalho em equipe, prezamos pela união e humilda
 > Na vida, não fazemos somente aquilo que queremos e gostamos, precisamos construir uma base sólida, até lá, temos muito chão. Não vivemos sozinhos, precisamos das pessoas ao nosso redor, não é ?. Nada é fácil, mas é preciso ser feito, em parceria.
 
 ### Conhecimento:
-Mesmo que você não atenda a todos os requisitos necessários no momento, tente! Durante o projeto proposto como desafio, você terá a oportunidade de aprender e desenvolver suas habilidades, independente do resultado, permita-se a aprender. 
+Mesmo que você não atenda a todos os requisitos necessários no momento, tente! Durante o projeto proposto como desafio, você terá a oportunidade de aprender e desenvolver suas habilidades, independente do resultado, permita-se a aprender.
+
+### Responsabilidades:
+* Desenvolver e entregar as features da qual for responsável do projeto que estiver inserido da sua área de responsabilidade. 
+* Resolver problemas e atividades que estejam fora da sua área de responsabilidade. 
+* Participar, contribuir, discutir, questionar, compartilhar e sugerir.
+* Evoluir profissionalmente.
+
+### Benefícios:
+Servido almoço todos os dias, em buffet tendo um local climatizado e confortável para almoçar.
 
 #### Base:
   * Resolver problemas com tecnologia.
